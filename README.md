@@ -72,3 +72,6 @@ app as `screenshots/app.png`, then add this Markdown here:
 ```markdown
 ![Language Translation Tool](screenshots/app.png)
 ```
+##Live Link
+To access the live prototype:
+https://codealpha-language-translation-tool-project.streamlit.app/
